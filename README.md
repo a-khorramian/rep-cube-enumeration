@@ -18,15 +18,17 @@ of this repository.
 
 ## Background
 
-A *rep-cube* of order *k* is an arrangement of *k* hexominoes (polyominoes of six
-squares), connected edge-to-edge, that can be folded into a cube. This work
+A *rep-cube* of order *k* is a polyomino that is dissected into *k* foldable hexominoes
+(polyominoes of six squares), connected edge-to-edge, and that folds into a cube of side
+√(area/6) (= √*k* when all pieces have equal area). This work
 introduces a three-dimensional, cube-based state space and a DFS enumeration that,
 for order *k* = 4, provably generates every valid arrangement of four polyominoes on
 the cube surface (a *cube solution*) up to the 48 symmetry states of a cube solution
 (see [`completeness.md`](completeness.md)), then unfolds each cube solution into the
 corresponding 2D rep-cube solutions along the eleven rep-cube spaces.
 
-For order *k* = 4 the method yields **69,537 rep-cubes** in total (55,219
+For order *k* = 4, unfolding the 28,824 unique cube solutions that contain a standard
+piece along the eleven rep-cube spaces yields **69,537 rep-cubes** in total (55,219
 non-cuttable, 14,318 cuttable), together with **903 uniform rep-cubes** — roughly
 7.7× and 5.7× the counts of the most comparable prior enumeration, respectively.
 
